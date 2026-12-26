@@ -1,0 +1,1015 @@
+{
+  "models/assignment.py": {
+    "source": "assignment.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 10.0,
+      "x": [
+        [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          1.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "models/binpacking.py": {
+    "source": "binpacking.ipynb",
+    "kind": "executed",
+    "note": "The packing is not unique.",
+    "expected": {
+      "objective": 2.0
+    }
+  },
+  "models/branch_and_bound.py": {
+    "source": "branch-and-bound.ipynb",
+    "kind": "executed",
+    "note": "Examples 1 to 3 executed; examples 4 and 5 are text in the notebook (233.333 there is 700/3).",
+    "expected": {
+      "example_1": {
+        "relaxed": 471.6666666666667,
+        "objective": 471.0,
+        "x": [
+          1.0,
+          117.0
+        ]
+      },
+      "example_2": {
+        "relaxed": 23.750000000000004,
+        "objective": 23.0,
+        "x": [
+          3.0,
+          2.0
+        ]
+      },
+      "example_3_knapsack": {
+        "relaxed": 20.857142857142858,
+        "objective": 19.0,
+        "x": [
+          -0.0,
+          -0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "example_4": {
+        "relaxed": 23.75,
+        "objective": 23,
+        "x": [
+          3,
+          2
+        ]
+      },
+      "example_5": {
+        "relaxed": 233.33333333333334,
+        "objective": 233,
+        "x": [
+          16,
+          67
+        ]
+      }
+    }
+  },
+  "models/capacity_planning.py": {
+    "source": "capacity-planning.ipynb",
+    "kind": "executed",
+    "expected": {
+      "fixed": {
+        "objective": 700.0,
+        "x": [
+          100.0,
+          100.0
+        ]
+      },
+      "total_capacity": {
+        "objective": 800.0,
+        "x": [
+          0.0,
+          200.0
+        ],
+        "capacity": [
+          400.0,
+          200.0
+        ]
+      },
+      "budget_two_resources": {
+        "objective": 134.02061855670104,
+        "x": [
+          0.0,
+          10.309278350515465
+        ],
+        "capacity": [
+          51.54639175257732,
+          41.23711340206186
+        ]
+      },
+      "budget_three_resources": {
+        "objective": 109.2436974789916,
+        "x": [
+          0.0,
+          8.403361344537815
+        ],
+        "capacity": [
+          42.016806722689076,
+          33.61344537815126,
+          92.43697478991596
+        ]
+      }
+    }
+  },
+  "models/color_blocks.py": {
+    "source": "color-blocks.ipynb",
+    "kind": "executed",
+    "expected": {
+      "y": 1.0,
+      "b": 8.0,
+      "g": 3.0,
+      "r": 7.0
+    }
+  },
+  "models/cpm.py": {
+    "source": "cpm.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 38.0,
+      "critical": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "H"
+      ]
+    }
+  },
+  "models/cutting_stock.py": {
+    "source": "cutting-stock.ipynb",
+    "kind": "executed",
+    "note": "Only the objective is compared; the cutting plan is not unique.",
+    "expected": {
+      "objective": 13.0
+    }
+  },
+  "models/diet.py": {
+    "source": "diet.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 640.0,
+      "x": [
+        40.0,
+        20.0
+      ]
+    }
+  },
+  "models/digit_finding_problem.py": {
+    "source": "digit-finding-problem.ipynb",
+    "kind": "executed",
+    "expected": {
+      "goal_programming": [
+        4.0,
+        8.0,
+        3.0
+      ],
+      "constraint_satisfaction": [
+        4.0,
+        8.0,
+        3.0
+      ]
+    }
+  },
+  "models/dual_of_games.py": {
+    "source": "dual-of-games.ipynb",
+    "kind": "derived",
+    "note": "The notebook solves nothing. The payoff matrix has a saddle point in row 2, column 1.",
+    "expected": {
+      "primal": {
+        "value": 4,
+        "probabilities": [
+          0,
+          1
+        ]
+      },
+      "dual": {
+        "value": 4,
+        "probabilities": [
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "models/duality.py": {
+    "source": "duality.ipynb",
+    "kind": "executed",
+    "note": "The dual has more than one solution, so only its objective is compared.",
+    "expected": {
+      "primal": {
+        "objective": 24.0,
+        "x": [
+          8.0,
+          -0.0
+        ]
+      },
+      "dual": {
+        "objective": 24.0
+      }
+    }
+  },
+  "models/dual_simplex.py": {
+    "source": "dual-simplex.ipynb",
+    "kind": "published",
+    "note": "Results of the tableaus in the notebook, which has no code.",
+    "expected": {
+      "example_1": {
+        "objective": 1200,
+        "x": [
+          12,
+          0
+        ]
+      },
+      "example_2": {
+        "objective": 4.2,
+        "x": [
+          0.6,
+          1.2
+        ]
+      }
+    }
+  },
+  "models/entropy_dice.py": {
+    "source": "entropy-dice.ipynb",
+    "kind": "published",
+    "note": "Saved output of the notebook, equal to the closed-form solution. With current versions of JuMP and Ipopt the notebook stops at p = 0, because the gradient of its own logarithm is zero there.",
+    "expected": {
+      "objective": 1.791759469228055,
+      "p": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666
+      ]
+    }
+  },
+  "models/fixed_charge_problem.py": {
+    "source": "fixed-charge-problem.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 62.0,
+      "x": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "y": [
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    }
+  },
+  "models/game.py": {
+    "source": "game.ipynb",
+    "kind": "executed",
+    "expected": {
+      "problem_1": {
+        "value": 2.0,
+        "probabilities": [
+          -0.0,
+          1.0
+        ]
+      },
+      "problem_2": {
+        "value": 2.0,
+        "probabilities": [
+          -0.0,
+          1.0
+        ]
+      },
+      "problem_3": {
+        "value": 6.333333333333334,
+        "probabilities": [
+          0.3333333333333333,
+          0.6666666666666667
+        ]
+      },
+      "problem_4": {
+        "value": 6.0,
+        "probabilities": [
+          -0.0,
+          1.0
+        ]
+      },
+      "problem_5": {
+        "value": 2.0,
+        "probabilities": [
+          0.5,
+          0.5
+        ]
+      },
+      "problem_6": {
+        "value": 5.0,
+        "probabilities": [
+          1.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      "problem_7": {
+        "value": 7.0,
+        "probabilities": [
+          1.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      "problem_8": {
+        "value": 3.0,
+        "probabilities": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ]
+      },
+      "problem_7_column": {
+        "value": -7.0,
+        "probabilities": [
+          -0.0,
+          -0.0,
+          1.0
+        ]
+      },
+      "problem_8_column": {
+        "value": -3.0,
+        "probabilities": [
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0
+        ]
+      }
+    }
+  },
+  "models/game_stone_paper_scissors.py": {
+    "source": "game-stone-paper-scissors.ipynb",
+    "kind": "executed",
+    "expected": {
+      "value": 0,
+      "probabilities": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333334
+      ]
+    }
+  },
+  "models/goal_programming.py": {
+    "source": "goal programming.ipynb",
+    "kind": "executed",
+    "note": "The last two examples have no code; their solutions are in the text of the notebook.",
+    "expected": {
+      "max_profit": {
+        "objective": 1334.0,
+        "x": [
+          7.999999999999983,
+          114.00000000000001
+        ]
+      },
+      "weighted": {
+        "objective": 3.6206896551724146,
+        "x": [
+          11.379310344827585,
+          109.65517241379311
+        ],
+        "under": [
+          0.0,
+          3.6206896551724146
+        ]
+      },
+      "priority_1": {
+        "objective": 0.0
+      },
+      "priority_2": {
+        "objective": 15.0,
+        "x": [
+          15.0,
+          105.0
+        ]
+      },
+      "cassette": {
+        "objective": 5.0
+      },
+      "equal_amounts": {
+        "objective": 30,
+        "x": [
+          45,
+          45
+        ]
+      },
+      "minimum_units": {
+        "objective": 5,
+        "x": [
+          15,
+          10
+        ]
+      }
+    }
+  },
+  "models/knapsack.py": {
+    "source": "knapsack.ipynb",
+    "kind": "executed",
+    "note": "In the second instance all items have the same value per weight, so the selection is not unique.",
+    "expected": {
+      "seven_items": {
+        "objective": 19.0,
+        "selected": [
+          3.0,
+          6.0
+        ]
+      },
+      "five_items": {
+        "objective": 100.0
+      },
+      "six_items": {
+        "objective": 40.0
+      }
+    }
+  },
+  "models/kuhn_tucker1.py": {
+    "source": "kuhn-tucker1.ipynb",
+    "kind": "executed",
+    "note": "Executed without the option autodiff = :forward, which current NLsolve versions reject.",
+    "expected": {
+      "objective": 1.4142135623730936,
+      "x": [
+        0.7071067811865468,
+        -0.7071067811865468
+      ],
+      "multiplier": 0.707106781186547
+    }
+  },
+  "models/kuhn_tucker_for_linear_problem.py": {
+    "source": "kuhn-tucker-for-linear-problem.ipynb",
+    "kind": "executed",
+    "note": "Executed without the option autodiff = :forward, which current NLsolve versions reject.",
+    "expected": {
+      "objective": 60.0,
+      "x": [
+        20.00000000001845,
+        -9.22409944378779e-12
+      ],
+      "multipliers": [
+        0.6000000000000922,
+        4.612599278140623e-13,
+        1.0000000000009226
+      ]
+    }
+  },
+  "models/lad.py": {
+    "source": "lad.ipynb",
+    "kind": "executed",
+    "note": "The line for the phone data is not unique: beta = (-56.609, 1.1727) upstream has the same sum of deviations.",
+    "expected": {
+      "phones": {
+        "objective": 844.0
+      },
+      "tiny": {
+        "objective": 3.0999999999999996,
+        "betas": [
+          1.2999999999999998,
+          1.7000000000000002
+        ]
+      }
+    }
+  },
+  "models/maximum_flow.py": {
+    "source": "maximum-flow.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 60.0
+    }
+  },
+  "models/maximum_flow_2.py": {
+    "source": "maximum-flow-2.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 23.0
+    }
+  },
+  "models/minimum_spanning_tree.py": {
+    "source": "minimum-spanning-tree.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 17.0,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "models/multiobjective_lp.py": {
+    "source": "multiobjective-lp.ipynb",
+    "kind": "published",
+    "note": "Values of the corner point table. The composite function in the text, 2 x1 + 5 x2, is a slip: the table and the goals 5 x1 + 6 x2 and 3 x1 + 2 x2 give 2 x1 + 4 x2 = 240.",
+    "expected": {
+      "revenue": {
+        "objective": 360,
+        "x": [
+          0,
+          60
+        ]
+      },
+      "total_profit": {
+        "objective": 240,
+        "x": [
+          0,
+          60
+        ]
+      }
+    }
+  },
+  "models/nonlinear_least_squares.py": {
+    "source": "nonlinear-least-squares.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 1.2746384466126457,
+      "parameters": [
+        0.38059405881246805,
+        0.0032566474865970306,
+        1.5027725116956037
+      ],
+      "residuals": [
+        -0.31423267839397373,
+        -0.7874638784697119,
+        0.6641434947615608,
+        -0.3234195348460105,
+        0.10054915908810358
+      ]
+    }
+  },
+  "models/optimal_system_design.py": {
+    "source": "optimal system design.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 300.0,
+      "x": [
+        0.0,
+        100.0
+      ],
+      "capacity": [
+        300.0,
+        200.0
+      ]
+    }
+  },
+  "models/p_median.py": {
+    "source": "p-median.ipynb",
+    "kind": "executed",
+    "note": "Depots 2 and 5 (upstream) and 2 and 6 are equally good.",
+    "expected": {
+      "objective": 8.06449510224598
+    }
+  },
+  "models/pert.py": {
+    "source": "pert.ipynb",
+    "kind": "executed",
+    "expected": {
+      "mean": 18.166666666666668,
+      "path": [
+        "A",
+        "C",
+        "H",
+        "I",
+        "K"
+      ],
+      "stddev": 1.2133516482134197,
+      "interval": [
+        15.788497436168365,
+        20.54483589716497
+      ]
+    }
+  },
+  "models/portfolio_optimization.py": {
+    "source": "portfolio-optimization.ipynb",
+    "kind": "published",
+    "note": "Saved output; the objective is the printed quadratic function at the printed weights.",
+    "expected": {
+      "objective": 0.01885454168754729,
+      "weights": [
+        0.06929729528398022,
+        0.46227492862100794,
+        0.46842777609501185
+      ],
+      "expected_return": 0.4977798298746803
+    }
+  },
+  "models/portfolio_optimization_2.py": {
+    "source": "portfolio-optimization-2.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.052607884091941934,
+      "weights": [
+        0.23591044304012718,
+        0.7640895569598729
+      ]
+    }
+  },
+  "models/project_selection.py": {
+    "source": "project-selection.ipynb",
+    "kind": "executed",
+    "expected": {
+      "three_years": {
+        "objective": 180.0,
+        "selected": [
+          3,
+          5
+        ]
+      },
+      "two_years": {
+        "objective": 235.0,
+        "selected": [
+          1,
+          2,
+          3,
+          6
+        ]
+      }
+    }
+  },
+  "models/quantileregression.py": {
+    "source": "quantileregression.ipynb",
+    "kind": "executed",
+    "note": "Quartiles: loss of the coefficients from the notebook. Other quantiles are only plotted there; their loss is computed with SciPy. The lines are not unique (e.g. for 0.25 and 0.5), so the losses are compared.",
+    "expected": {
+      "objectives": [
+        0.0,
+        43.567142857142855,
+        86.90799999999987,
+        129.6642857142854,
+        171.95882352941135,
+        214.1500000000001,
+        256.09888888888855,
+        297.73736842105217,
+        339.19684210526265,
+        380.6157142857136,
+        422.0,
+        459.1735294117649,
+        489.8235294117648,
+        490.5069230769234,
+        439.3349999999998,
+        384.5357142857144,
+        324.8613333333333,
+        257.89625000000007,
+        183.03333333333316,
+        96.07315789473687,
+        0.0
+      ]
+    }
+  },
+  "models/sensitivity.py": {
+    "source": "sensitivity.ipynb",
+    "kind": "executed",
+    "note": "The text gives z = 24 for the first solution (4, 4); the code and 3 * 4 + 4 * 4 give 28.",
+    "expected": {
+      "base": {
+        "objective": 28.0,
+        "x": [
+          4.0,
+          4.0
+        ]
+      },
+      "rhs_15_percent": {
+        "objective": 32.19916666666667,
+        "x": [
+          4.6001666666666665,
+          4.599666666666667
+        ]
+      },
+      "rhs_50_percent": {
+        "objective": 42.0,
+        "x": [
+          6.0,
+          6.0
+        ]
+      },
+      "rhs_100_percent": {
+        "objective": 56.0,
+        "x": [
+          8.0,
+          8.0
+        ]
+      },
+      "cost_y_5": {
+        "objective": 32.0,
+        "x": [
+          4.0,
+          4.0
+        ]
+      },
+      "cost_x_6": {
+        "objective": 40.0,
+        "x": [
+          4.0,
+          4.0
+        ]
+      },
+      "dual": {
+        "objective": 28.0,
+        "x": [
+          0.8333333333333334,
+          0.2222222222222222
+        ]
+      }
+    }
+  },
+  "models/set_covering.py": {
+    "source": "set-covering.ipynb",
+    "kind": "executed",
+    "expected": {
+      "two_lamps": 10.0,
+      "one_lamp": 5.0
+    }
+  },
+  "models/shadow_price.py": {
+    "source": "shadow_price.ipynb",
+    "kind": "executed",
+    "expected": {
+      "rhs_100": {
+        "objective": 500.0,
+        "x": [
+          -0.0,
+          100.0
+        ],
+        "duals": [
+          5.0
+        ]
+      },
+      "rhs_101": {
+        "objective": 505.0,
+        "x": [
+          -0.0,
+          101.0
+        ],
+        "duals": [
+          5.0
+        ]
+      },
+      "dual": {
+        "objective": 500.0,
+        "x": [
+          5.0
+        ],
+        "duals": [
+          100.0
+        ]
+      }
+    }
+  },
+  "models/shortestpath.py": {
+    "source": "shortestpath.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 8.0,
+      "path": [
+        1,
+        3,
+        6,
+        7
+      ]
+    }
+  },
+  "models/shortest_path_winston.py": {
+    "source": "shortest-path-winston.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 31.0
+    }
+  },
+  "models/simplex_iterations.py": {
+    "source": "simplex-iterations.ipynb",
+    "kind": "published",
+    "note": "Printed solutions (183.33, 66.67, 16.67 and 183.33, 1.333, 0.333) as fractions.",
+    "expected": {
+      "maximize": {
+        "objective": 183.33333333333334,
+        "x": [
+          66.66666666666667,
+          16.666666666666668
+        ]
+      },
+      "minimize": {
+        "objective": 183.33333333333334,
+        "x": [
+          1.3333333333333333,
+          0.3333333333333333
+        ]
+      }
+    }
+  },
+  "models/switching_constraints.py": {
+    "source": "switching-constraints.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 10714.285714285716,
+      "x": 178.57142857142858,
+      "y": 0.0
+    }
+  },
+  "models/transportation.py": {
+    "source": "transportation.ipynb",
+    "kind": "executed",
+    "note": "Only the cost is compared; the shipments are not unique.",
+    "expected": {
+      "objective": 2270.0
+    }
+  },
+  "models/transportation_short.py": {
+    "source": "transportation-short.ipynb",
+    "kind": "executed",
+    "note": "Only the cost is compared; the shipments are not unique.",
+    "expected": {
+      "objective": 3180.0
+    }
+  },
+  "models/transshipment.py": {
+    "source": "transshipment.ipynb",
+    "kind": "executed",
+    "note": "Only the cost is compared; the shipments are not unique.",
+    "expected": {
+      "objective": 1050.0
+    }
+  },
+  "models/transshipment_winston.py": {
+    "source": "transshipment-winston.ipynb",
+    "kind": "executed",
+    "note": "Only the cost is compared; the shipments are not unique.",
+    "expected": {
+      "objective": 6370.0
+    }
+  },
+  "models/traveling_salesman.py": {
+    "source": "traveling-salesman.ipynb",
+    "kind": "derived",
+    "note": "Enumeration of all tours. The value 20.097 of the genetic algorithm is not a tour length because of two errors in the upstream cost function (see the docstring of the model).",
+    "expected": {
+      "objective": 15.048627177541054
+    }
+  },
+  "models/two_stage_simplex.py": {
+    "source": "two-stage-simplex.ipynb",
+    "kind": "executed",
+    "expected": {
+      "phase_one": 0,
+      "objective": 381.8181818181818,
+      "x": [
+        21.81818181818182,
+        13.636363636363635
+      ]
+    }
+  },
+  "models/notes_integer_programming.py": {
+    "source": "notes/or/integer-programming/integerprogramming.tex",
+    "kind": "published",
+    "note": "The note has no output for the knapsack with related items; its optimum 18 follows because the printed solution already contains items 3 and 4.",
+    "expected": {
+      "knapsack": {
+        "objective": 18,
+        "selected": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "knapsack_related_items": 18,
+      "projects": {
+        "selected": [
+          1,
+          2,
+          4
+        ]
+      },
+      "assignment": {
+        "objective": 13,
+        "x": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "packages": {
+        "objective": 230,
+        "x": [
+          0,
+          250,
+          0,
+          0
+        ]
+      },
+      "lamps": 8,
+      "shortest_path": {
+        "objective": 6,
+        "path": [
+          1,
+          3,
+          7
+        ]
+      },
+      "switching": {
+        "objective": 28000,
+        "x": 0,
+        "y": 700
+      }
+    }
+  },
+  "models/notes_column_generation.py": {
+    "source": "notes/or/column_generation.pdf",
+    "kind": "published",
+    "atol": 6e-05,
+    "note": "The PDF prints four decimals.",
+    "expected": {
+      "objective": 1763.6364,
+      "objectives": [
+        0,
+        1200,
+        1600,
+        1763.6364
+      ],
+      "entering": [
+        "C",
+        "I",
+        "F"
+      ],
+      "x": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        90.9091,
+        0,
+        163.6364
+      ],
+      "duals": [
+        1.2727,
+        0.4091,
+        0
+      ],
+      "reduced_costs": [
+        -4.2273,
+        -4.5455,
+        -2.9091,
+        -1.6364,
+        -9.8636,
+        0,
+        -7.3182,
+        0
+      ]
+    }
+  }
+}

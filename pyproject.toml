@@ -1,0 +1,25 @@
+[project]
+name = "or-julia-notebooks-gamspy"
+version = "0.1.0"
+description = "GAMSPy translations of the operations research notebooks of jbytecode"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = ["gamspy>=1.31"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist", "ruff"]
+oracle = ["scipy"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
